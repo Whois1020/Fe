@@ -60,10 +60,9 @@ Hola *%name* Soy *Mafia*
 ╚═════ ♢.✰.♢ ═══════
 
 ╔══════ •『 𝑰𝑵𝑭𝑶-𝑼𝑺𝑬𝑹』
-║  🤖 Bot: ©Bot-Mafia®
+║  🤖 Bot: ©Bot Mafia
 ║  💎 Modo: Privado
 ║  💨 Baileys: Multi Device
-║  🪄 Tiempo Activo: %muptime
 ║  🎩 Usuarios: %totalreg 
 ╚═════ ♢.✰.♢ ════════
 
@@ -71,8 +70,8 @@ Hola *%name* Soy *Mafia*
  %readmore
 \t\t\t⚙️_*𝐋𝐈𝐒𝐓𝐀 𝐃𝐄 𝐂𝐎𝐌𝐀𝐍𝐃𝐎𝐒*_ 🚀
 `.trimStart(),
-  header: '*╭╍╍╍╍❖【 *%category* 】',
-  body: '┋💎›【 %cmd %islimit %isPremium\n',
+  header: '*╭╍╍╍╍❖【 %category 】*',
+  body: '*┋💎›【 %cmd %islimit %isPremium*\n',
   footer: '*╰╍╍╍╍❖•ೋ° °ೋ•❖╍╍╍╍╯*',
   after: `© ${textbot}`,
 }
